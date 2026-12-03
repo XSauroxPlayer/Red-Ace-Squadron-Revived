@@ -2,6 +2,8 @@
 
 *[Leggi in italiano](README.it.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![Allied mission 1 in 21:9 at 3440x1440](docs/screenshot.png)
 
 **Red Ace Squadron** (Small Rockets), the WWI air combat game, running on Windows 10 and 11. The game was made for
@@ -131,3 +133,7 @@ Environment variables read by `ddraw.dll`:
 
 The code in this repository is under the [MIT License](LICENSE). Red Ace Squadron and its data belong to their rights
 holders.
+
+## Support
+
+This project is free. If it is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/xsauroxplayer).

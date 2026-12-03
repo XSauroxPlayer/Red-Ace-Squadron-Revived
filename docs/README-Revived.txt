@@ -1,5 +1,6 @@
 RED ACE SQUADRON - REVIVED
 https://github.com/XSauroxPlayer/Red-Ace-Squadron-Revived
+Support / Supporto: https://ko-fi.com/xsauroxplayer
 
 Red Ace Squadron (Small Rockets), version 1.09 ("v1.10 Pro"), for Windows 10 and 11.
 No installation and no license key needed: run acenet_client_release.exe.

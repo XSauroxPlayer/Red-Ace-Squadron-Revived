@@ -2,6 +2,8 @@
 
 *[Read in English](README.md)*
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
+
 ![Missione alleata 1 in 21:9 a 3440x1440](docs/screenshot.png)
 
 **Red Ace Squadron** (Small Rockets), il gioco di combattimento aereo della prima guerra mondiale, su Windows 10 e 11.
@@ -132,3 +134,7 @@ Variabili d'ambiente lette da `ddraw.dll`:
 
 Il codice di questo repository è sotto [licenza MIT](LICENSE). Red Ace Squadron e i suoi dati appartengono ai
 rispettivi titolari dei diritti.
+
+## Supporto
+
+Questo progetto è gratuito. Se ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/xsauroxplayer).
